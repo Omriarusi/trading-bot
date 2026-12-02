@@ -1,6 +1,6 @@
 """S&P 500 constituents — generated, do not edit by hand.
 
-Snapshot taken 2026-11-01 from Wikipedia.
+Snapshot taken 2026-12-02 from Wikipedia.
 Regenerate with: python scripts/refresh_sp500.py
 
 Important when reading any backtest run against this list: these are the
@@ -14,7 +14,7 @@ which is the actual use.
 
 from __future__ import annotations
 
-SP500_SNAPSHOT_DATE = "2026-11-01"
+SP500_SNAPSHOT_DATE = "2026-12-02"
 
 SP500: tuple[str, ...] = (
     "A", "AAPL", "ABBV", "ABNB", "ABT", "ACGL", "ACN", "ADBE",
@@ -51,16 +51,16 @@ SP500: tuple[str, ...] = (
     "IQV", "IR", "IRM", "ISRG", "IT", "ITW", "IVZ", "J",
     "JBHT", "JBL", "JCI", "JKHY", "JNJ", "JPM", "KDP", "KEY",
     "KEYS", "KHC", "KIM", "KKR", "KLAC", "KMB", "KMI", "KO",
-    "KR", "KVUE", "L", "LDOS", "LEN", "LH", "LHX", "LII",
-    "LIN", "LITE", "LLY", "LMT", "LNT", "LOW", "LRCX", "LULU",
-    "LUV", "LVS", "LYB", "LYV", "MA", "MAA", "MAR", "MAS",
-    "MCD", "MCHP", "MCK", "MCO", "MDLZ", "MDT", "MET", "META",
-    "MGM", "MKC", "MLM", "MMM", "MNST", "MO", "MOS", "MPC",
-    "MPWR", "MRK", "MRNA", "MRSH", "MRVL", "MS", "MSCI", "MSFT",
-    "MSI", "MTB", "MTD", "MU", "NCLH", "NDAQ", "NDSN", "NEE",
-    "NEM", "NFLX", "NI", "NKE", "NOC", "NOW", "NRG", "NSC",
-    "NTAP", "NTRS", "NUE", "NVDA", "NVR", "NWS", "NWSA", "NXPI",
-    "O", "ODFL", "OKE", "OMC", "ON", "ORCL", "ORLY", "OTIS",
+    "KR", "L", "LDOS", "LEN", "LH", "LHX", "LII", "LIN",
+    "LITE", "LLY", "LMT", "LNT", "LOW", "LRCX", "LULU", "LUV",
+    "LVS", "LYB", "LYV", "MA", "MAA", "MAR", "MAS", "MCD",
+    "MCHP", "MCK", "MCO", "MDLZ", "MDT", "MET", "META", "MGM",
+    "MKC", "MLM", "MMM", "MNST", "MO", "MOS", "MPC", "MPWR",
+    "MRK", "MRNA", "MRSH", "MRVL", "MS", "MSCI", "MSFT", "MSI",
+    "MTB", "MTD", "MU", "NCLH", "NDAQ", "NDSN", "NEE", "NEM",
+    "NFLX", "NI", "NKE", "NOC", "NOW", "NRG", "NSC", "NTAP",
+    "NTRS", "NUE", "NVDA", "NVR", "NWS", "NWSA", "NXPI", "O",
+    "ODFL", "OKE", "OKTA", "OMC", "ON", "ORCL", "ORLY", "OTIS",
     "OXY", "P", "PANW", "PAYX", "PCAR", "PCG", "PEG", "PEP",
     "PFE", "PFG", "PG", "PGR", "PH", "PHM", "PKG", "PLD",
     "PLTR", "PM", "PNC", "PNR", "PNW", "PODD", "PPG", "PPL",
