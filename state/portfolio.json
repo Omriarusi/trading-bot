@@ -2,10 +2,10 @@
   "equity_at_session_start": 1400.0,
   "halted_on": null,
   "halted_reason": null,
-  "last_run_utc": "2027-01-01T21:27:24+00:00",
-  "last_session_date": "2027-01-01",
+  "last_run_utc": "2027-01-02T00:54:46+00:00",
+  "last_session_date": "2027-01-02",
   "peak_equity": 1400.0,
   "positions": {},
-  "run_count": 395,
+  "run_count": 396,
   "version": 1
 }
